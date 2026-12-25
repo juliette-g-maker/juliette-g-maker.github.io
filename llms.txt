@@ -1,28 +1,47 @@
 # Juliette Guyot
 
-> Portfolio of Juliette Guyot, based in Paris. EDHEC BBA graduate (Luxury Marketing) currently pursuing the Master in Data Science & AI Strategy at emlyon business school. Looking for a 6-month end-of-studies internship (or a V.I.E.) from June 2027 as a Business / Data Analyst: sales performance, CRM or data consulting, in France or abroad.
+> Portfolio of Juliette Guyot, based in Paris. EDHEC BBA graduate (Luxury Marketing) currently pursuing the Master in Data Science & AI Strategy at emlyon business school. Looking for a 6-month end-of-studies internship (or a V.I.E.) from June 2027 as a Business / Data Analyst or Data Science intern: sales performance, CRM or data consulting, in France or abroad.
 
-The site is a single bilingual page (French / English). Her business and BI background comes from field and wholesale roles in luxury retail, complemented by data skills (Python, SQL, statistics, machine learning).
+The site is a single bilingual page (French / English). Her business and BI background comes from field and wholesale roles in luxury retail (Chanel, Hermès), complemented by data skills (SQL, Python, machine learning).
 
 ## Site
 
-- [Portfolio (profile, experience, education, skills, project, contact)](https://www.juliette-guyot.com/)
+- [Portfolio (profile, experience & education, certifications, languages, skills, project, contact)](https://www.juliette-guyot.com/)
 
 ## Résumés
 
-- [CV — Français (PDF)](https://www.juliette-guyot.com/assets/Juliette_Guyot_CV_FR.pdf)
-- [CV — English (PDF)](https://www.juliette-guyot.com/assets/Juliette_Guyot_CV_EN.pdf)
+- [CV — Français (PDF, updated 25 Dec. 2026)](https://www.juliette-guyot.com/assets/Juliette_Guyot_CV_FR.pdf)
+- [CV — English (PDF, updated 25 Dec. 2026)](https://www.juliette-guyot.com/assets/Juliette_Guyot_CV_EN.pdf)
 
-## Background
+## Availability
 
-- Education: Master in Data Science & Artificial Intelligence Strategy, emlyon business school (Paris, expected Dec. 2027, with an academic exchange at McGill University, Montreal, Mar.-May 2027); BBA in International Business Management, EDHEC Business School (Luxury Marketing specialization, 2022-2026); academic exchange at Pace University, Lubin School of Business, New York (Global Manager Certificate, Jan.-Jun. 2024).
-- Experience: Chanel — Customer Engagement Project Manager Assistant, Fragrance & Beauty Wholesale (Jan.-Jul. 2026); Chanel — Learning Manager Assistant, Grand Cambon flagships (Jan.-Jul. 2025); Absoluty Luxury Rental — Digital Marketing Assistant (summer 2024); Hermès — Sales Assistant (summer 2023).
-- Skills: Power BI, Tableau, Salesforce, Google Analytics, Google Ads, SEMrush, Excel, Python, SQL, Git & GitHub, statistics, machine learning.
-- Languages: French (native), English (C1, TOEIC 985/990).
+- 6-month end-of-studies internship or V.I.E., starting June 2027, in France or abroad.
 
-## Project
+## Education
 
-- [Walmart Retail Analysis — Streamlit dashboard on weekly sales of 45 stores](https://walmart-retail-analysis-rybp8bgwppzybghnnvt9p5.streamlit.app/)
+- Master in Data Science & Artificial Intelligence Strategy, emlyon business school (Paris), expected Dec. 2027. Key focus areas: machine learning, LLMs, recommender systems, Internet of Things, cloud computing, AI & ethics.
+- Academic exchange at McGill University (Montreal, Canada), Mar.-May 2027, as part of the emlyon Master.
+- BBA in International Business Management, EDHEC Business School (Lille), June 2026, Luxury Marketing concentration.
+- Academic exchange at Pace University, Lubin School of Business (New York, USA), Jan.-Jun. 2024, Global Manager Certificate (GMC): digital marketing, visual analytics, international trade & business.
+
+## Experience
+
+- Chanel (Paris) — Customer Engagement Project Manager Assistant, Fragrance & Beauty Wholesale, Jan.-Jul. 2026: BtoB visit analysis for Trade Marketing activations; field population database; contribution to KPI and activation reporting on existing Power BI dashboards (1,500+ points of sale); multi-source data checks; weekly network-performance newsletter; direct point of contact for field teams.
+- Chanel (Paris) — Learning Manager Assistant, Grand Cambon flagships, Jan.-Jul. 2025: support for retail onboarding and training pathways (290+ coaching sessions over 6 months); weekly workshops; KPI tracking.
+- Absoluty Luxury Rental (Antibes) — Digital Marketing Assistant, Jun.-Aug. 2024: web pages ranked #1 on Google for 30 targeted keywords; video and social content; CRM email campaigns and Google Ads.
+- Hermès (Cannes) — Sales Assistant, Jun.-Aug. 2023.
+
+## Data projects
+
+- [Walmart Retail Analysis — Streamlit dashboard on weekly sales of 45 stores (2010-2012)](https://walmart-retail-analysis-rybp8bgwppzybghnnvt9p5.streamlit.app/) (shown on the portfolio).
+- Retail Sales Analysis (Maven Toys), SQL — listed on the CV: 829K sales across 50 stores; Electronics leads on margin rate (44.6% vs 21.2% for Toys).
+- Perceived Employability of Senior Executives, Python (pandas, scikit-learn) — listed on the CV: survey of 460 senior executives; linear regression (R² = 0.46) and logistic regression.
+
+## Skills and languages
+
+- Skills: SQL, Python, Git & GitHub, statistics, machine learning (scikit-learn), Power BI, Tableau, Salesforce, Google Analytics, Google Ads, SEMrush, Mailchimp, WordPress, Excel; LLMs and prompt engineering.
+- Certifications: Inside LVMH; Business of Luxury (Columbia University).
+- Languages: French (native), English (bilingual, C1, TOEIC 985/990), Russian (currently learning).
 
 ## Contact
 
