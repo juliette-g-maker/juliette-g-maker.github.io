@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 
@@ -26,12 +26,13 @@
 <nav class="spine" id="spine">
   <ul id="spineList">
     <li><a href="#profil"><span class="tab">01</span> <span class="t-fr">Profil</span><span class="t-en" hidden>Profile</span></a></li>
-    <li><a href="#projet"><span class="tab">02</span> <span class="t-fr">Projets data</span><span class="t-en" hidden>Data projects</span></a></li>
-    <li><a href="#experience"><span class="tab">03</span> <span class="t-fr">Expérience &amp; Formation</span><span class="t-en" hidden>Experience &amp; Education</span></a></li>
-    <li><a href="#certifications"><span class="tab">04</span> <span class="t-fr">Certifications</span><span class="t-en" hidden>Certifications</span></a></li>
-    <li><a href="#langues"><span class="tab">05</span> <span class="t-fr">Langues</span><span class="t-en" hidden>Languages</span></a></li>
-    <li><a href="#competences"><span class="tab">06</span> <span class="t-fr">Compétences</span><span class="t-en" hidden>Skills</span></a></li>
-    <li><a href="#contact"><span class="tab">07</span> <span class="t-fr">Contact</span><span class="t-en" hidden>Contact</span></a></li>
+    <li><a href="#experience"><span class="tab">02</span> <span class="t-fr">Expérience</span><span class="t-en" hidden>Experience</span></a></li>
+    <li><a href="#formation"><span class="tab">03</span> <span class="t-fr">Formation</span><span class="t-en" hidden>Education</span></a></li>
+    <li><a href="#projet"><span class="tab">04</span> <span class="t-fr">Projets data</span><span class="t-en" hidden>Data projects</span></a></li>
+    <li><a href="#certifications"><span class="tab">05</span> <span class="t-fr">Certifications</span><span class="t-en" hidden>Certifications</span></a></li>
+    <li><a href="#langues"><span class="tab">06</span> <span class="t-fr">Langues</span><span class="t-en" hidden>Languages</span></a></li>
+    <li><a href="#competences"><span class="tab">07</span> <span class="t-fr">Compétences</span><span class="t-en" hidden>Skills</span></a></li>
+    <li><a href="#contact"><span class="tab">08</span> <span class="t-fr">Contact</span><span class="t-en" hidden>Contact</span></a></li>
   </ul>
   <div class="spine-footer">
     <a class="spine-footer-link" href="mailto:juliette-guyot@outlook.fr">juliette-guyot@outlook.fr</a>
@@ -105,48 +106,8 @@
     </ul>
   </section>
 
-  <section class="block" id="projet">
-    <h2><span class="tab">02</span> <span class="t-fr">Projets data</span><span class="t-en" hidden>Data projects</span></h2>
-    <div class="project-slot">
-      <p class="project-eyebrow">SQL</p>
-      <h3 class="project-title t-fr">Analyse des ventes retail (Maven Toys)</h3>
-      <h3 class="project-title t-en" hidden>Retail Sales Analysis (Maven Toys)</h3>
-      <p class="t-fr">Nettoyage et jointure de 829 K ventes sur 50 magasins (vues, CASE, fonctions fenêtre) : Electronics en tête sur le taux de marge (44,6 % vs 21,2 % pour Toys) ; pic de décembre 2017 (+41 % vs la moyenne) ; 77 lignes en rupture de stock.</p>
-      <p class="t-en" hidden>Cleaned and joined 829K sales across 50 stores (views, CASE, window functions): Electronics leads on margin rate (44.6% vs 21.2% for Toys); December 2017 peaked at +41% vs the monthly average; 77 store-product lines out of stock.</p>
-    </div>
-
-    <div class="project-slot">
-      <p class="project-eyebrow">Python (pandas, scikit-learn)</p>
-      <h3 class="project-title t-fr">Employabilité perçue des cadres seniors</h3>
-      <h3 class="project-title t-en" hidden>Perceived Employability of Senior Executives</h3>
-      <p class="t-fr">Enquête auprès de 460 cadres seniors : régression linéaire (R² = 0,46) identifiant la flexibilité et la conscience de sa valeur comme moteurs de la confiance ; régression logistique sur les demandeurs d'emploi.</p>
-      <p class="t-en" hidden>Analyzed survey data from 460 senior executives: linear regression (R² = 0.46) identified flexibility and value awareness as the main drivers of confidence; logistic regression to profile job seekers.</p>
-    </div>
-
-    <div class="project-slot">
-      <p class="project-eyebrow">SQL · Python · Streamlit</p>
-      <h3 class="project-title">Walmart Retail Analysis</h3>
-      <p class="t-fr">Analyse d'un jeu de données retail, du nettoyage à un dashboard Streamlit déployé en ligne.</p>
-      <p class="t-en" hidden>Analysis of a retail dataset, from data cleaning to a Streamlit dashboard deployed online.</p>
-      <div class="hero-links">
-        <a class="pill pill-solid" href="https://walmart-retail-analysis-rybp8bgwppzybghnnvt9p5.streamlit.app/" target="_blank" rel="noopener"><span class="t-fr">Voir le dashboard ↗</span><span class="t-en" hidden>View the dashboard ↗</span></a>
-      </div>
-    </div>
-
-    <!-- 4e projet (mini-projet machine learning) : masqué tant qu'il n'est pas prêt.
-         Pour l'afficher : supprimer l'attribut hidden et compléter les textes. -->
-    <div class="project-slot" id="projet-4" hidden>
-      <p class="project-eyebrow t-fr">Mini-projet machine learning</p>
-      <p class="project-eyebrow t-en" hidden>Machine learning mini-project</p>
-      <h3 class="project-title">À compléter</h3>
-      <p class="t-fr">À compléter.</p>
-      <p class="t-en" hidden>To be completed.</p>
-    </div>
-  </section>
-
   <section class="block" id="experience">
-    <h2><span class="tab">03</span> <span class="t-fr">Expérience &amp; Formation</span><span class="t-en" hidden>Experience &amp; Education</span></h2>
-    <p class="subhead"><span class="t-fr">Expérience</span><span class="t-en" hidden>Experience</span></p>
+    <h2><span class="tab">02</span> <span class="t-fr">Expérience</span><span class="t-en" hidden>Experience</span></h2>
 
     <article class="entry">
       <div class="entry-date">2026<br><span class="t-fr">6 mois</span><span class="t-en" hidden>6 months</span></div>
@@ -229,7 +190,10 @@
       </div>
     </article>
   
-    <p class="subhead" id="formation"><span class="t-fr">Formation</span><span class="t-en" hidden>Education</span></p>
+    </section>
+
+  <section class="block" id="formation">
+    <h2><span class="tab">03</span> <span class="t-fr">Formation</span><span class="t-en" hidden>Education</span></h2>
 
     <article class="entry">
       <div class="entry-date">2026—2027<br><span class="t-fr">Prévu déc. 2027</span><span class="t-en" hidden>Expected Dec. 2027</span></div>
@@ -284,8 +248,73 @@
     </article>
   </section>
 
+  <section class="block" id="projet">
+    <h2><span class="tab">04</span> <span class="t-fr">Projets data</span><span class="t-en" hidden>Data projects</span></h2>
+
+    <article class="entry">
+      <div class="entry-date">SQL</div>
+      <div class="entry-body">
+        <h3 class="t-fr">Analyse des ventes retail (Maven Toys)</h3>
+        <h3 class="t-en" hidden>Retail Sales Analysis (Maven Toys)</h3>
+        <ul class="t-fr">
+          <li>Nettoyage et jointure de 829 K ventes sur 50 magasins (vues, CASE, fonctions fenêtre)</li>
+          <li>Electronics en tête sur le taux de marge (44,6 % vs 21,2 % pour Toys)</li>
+          <li>Pic de décembre 2017 (+41 % vs la moyenne) ; 77 lignes en rupture de stock</li>
+        </ul>
+        <ul class="t-en" hidden>
+          <li>Cleaned and joined 829K sales across 50 stores (views, CASE, window functions)</li>
+          <li>Electronics leads on margin rate (44.6% vs 21.2% for Toys)</li>
+          <li>December 2017 peaked at +41% vs the monthly average; 77 store-product lines out of stock</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="entry">
+      <div class="entry-date">Python</div>
+      <div class="entry-body">
+        <h3 class="t-fr">Employabilité perçue des cadres seniors</h3>
+        <h3 class="t-en" hidden>Perceived Employability of Senior Executives</h3>
+        <p class="entry-org">pandas, scikit-learn</p>
+        <ul class="t-fr">
+          <li>Enquête auprès de 460 cadres seniors</li>
+          <li>Régression linéaire (R² = 0,46) identifiant la flexibilité et la conscience de sa valeur comme moteurs de la confiance</li>
+          <li>Régression logistique sur les demandeurs d'emploi</li>
+        </ul>
+        <ul class="t-en" hidden>
+          <li>Analyzed survey data from 460 senior executives</li>
+          <li>Linear regression (R² = 0.46) identified flexibility and value awareness as the main drivers of confidence</li>
+          <li>Logistic regression to profile job seekers</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="entry">
+      <div class="entry-date">Streamlit</div>
+      <div class="entry-body">
+        <h3>Walmart Retail Analysis</h3>
+        <p class="entry-org">SQL · Python · Streamlit</p>
+        <p class="entry-note t-fr">Analyse d'un jeu de données retail, du nettoyage à un dashboard Streamlit déployé en ligne.</p>
+        <p class="entry-note t-en" hidden>Analysis of a retail dataset, from data cleaning to a Streamlit dashboard deployed online.</p>
+        <div class="hero-links">
+          <a class="pill pill-solid" href="https://walmart-retail-analysis-rybp8bgwppzybghnnvt9p5.streamlit.app/" target="_blank" rel="noopener"><span class="t-fr">Voir le dashboard ↗</span><span class="t-en" hidden>View the dashboard ↗</span></a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 4e projet (mini-projet machine learning) : masqué tant qu'il n'est pas prêt.
+         Pour l'afficher : supprimer l'attribut hidden et compléter les textes. -->
+    <article class="entry" id="projet-4" hidden>
+      <div class="entry-date">Machine learning</div>
+      <div class="entry-body">
+        <h3>À compléter</h3>
+        <p class="entry-note t-fr">À compléter.</p>
+        <p class="entry-note t-en" hidden>To be completed.</p>
+      </div>
+    </article>
+  </section>
+
   <section class="block" id="certifications">
-    <h2><span class="tab">04</span> <span class="t-fr">Certifications</span><span class="t-en" hidden>Certifications</span></h2>
+    <h2><span class="tab">05</span> <span class="t-fr">Certifications</span><span class="t-en" hidden>Certifications</span></h2>
 
     <article class="entry">
       <div class="entry-date">2025<br><span class="t-fr">4 mois</span><span class="t-en" hidden>4 months</span></div>
@@ -309,7 +338,7 @@
   </section>
 
   <section class="block" id="langues">
-    <h2><span class="tab">05</span> <span class="t-fr">Langues</span><span class="t-en" hidden>Languages</span></h2>
+    <h2><span class="tab">06</span> <span class="t-fr">Langues</span><span class="t-en" hidden>Languages</span></h2>
     <div class="ledger">
       <div class="ledger-col">
         <table>
@@ -323,7 +352,7 @@
   </section>
 
   <section class="block" id="competences">
-    <h2><span class="tab">06</span> <span class="t-fr">Compétences</span><span class="t-en" hidden>Skills</span></h2>
+    <h2><span class="tab">07</span> <span class="t-fr">Compétences</span><span class="t-en" hidden>Skills</span></h2>
 
     <div class="ledger">
       <div class="ledger-col">
@@ -356,7 +385,7 @@
 
 
   <section class="block block-contact" id="contact">
-    <h2><span class="tab">07</span> <span class="t-fr">Contact</span><span class="t-en" hidden>Contact</span></h2>
+    <h2><span class="tab">08</span> <span class="t-fr">Contact</span><span class="t-en" hidden>Contact</span></h2>
     <p class="lede t-fr">Ouverte aux échanges autour de la data, du retail et du luxe. Disponible à partir de juin 2027 pour un stage de fin d'études de 6 mois ou un V.I.E.</p>
     <p class="lede t-en" hidden>Open to conversations about data, retail, and luxury. Available from June 2027 for a 6-month end-of-studies internship or a V.I.E.</p>
     <div class="hero-links">

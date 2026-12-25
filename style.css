@@ -568,3 +568,6 @@ footer{
   border-bottom: 1px solid var(--ink);
 }
 .subhead:first-of-type{ margin-top: 1.6rem; }
+
+.entry[hidden]{ display: none !important; }
+.entry .hero-links{ margin-top: 1rem; }
