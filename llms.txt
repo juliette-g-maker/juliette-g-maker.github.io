@@ -2,7 +2,7 @@
 
 > Portfolio of Juliette Guyot, based in Paris. EDHEC BBA graduate (Luxury Marketing) currently pursuing the Master in Data Science & AI Strategy at emlyon business school. Looking for a 6-month end-of-studies internship (or a V.I.E.) from June 2027 as a Business / Data Analyst: sales performance, CRM or data consulting, in France or abroad.
 
-The site is a single bilingual page (French / English). Python, SQL, statistics and machine learning are skills she is currently building; her business and BI background comes from field and wholesale roles in luxury retail.
+The site is a single bilingual page (French / English). Her business and BI background comes from field and wholesale roles in luxury retail, complemented by data skills (Python, SQL, statistics, machine learning).
 
 ## Site
 
@@ -17,7 +17,7 @@ The site is a single bilingual page (French / English). Python, SQL, statistics 
 
 - Education: Master in Data Science & Artificial Intelligence Strategy, emlyon business school (Paris); BBA in International Business Management, EDHEC Business School (Luxury Marketing specialization, 2022-2026); academic exchange at Pace University, Lubin School of Business, New York (Global Manager Certificate, Jan.-Jun. 2024).
 - Experience: Chanel — Customer Engagement Project Manager Assistant, Fragrance & Beauty Wholesale (Jan.-Jul. 2026); Chanel — Learning Manager Assistant, Grand Cambon flagships (Jan.-Jul. 2025); Absoluty Luxury Rental — Digital Marketing Assistant (summer 2024); Hermès — Sales Assistant (summer 2023).
-- Tools: Power BI, Tableau, Salesforce, Google Analytics, Google Ads, SEMrush, Excel. In progress: Python, SQL, Git & GitHub, statistics, machine learning.
+- Skills: Power BI, Tableau, Salesforce, Google Analytics, Google Ads, SEMrush, Excel, Python, SQL, Git & GitHub, statistics, machine learning.
 - Languages: French (native), English (C1).
 
 ## Project
