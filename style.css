@@ -550,3 +550,6 @@ footer{
   margin-bottom: 0.5rem;
 }
 .project-slot + .project-slot{ margin-top: 1.5rem; }
+
+.entry-org a{ text-decoration: underline; text-underline-offset: 3px; }
+.entry-org a:hover{ opacity: 0.6; }
