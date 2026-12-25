@@ -6,7 +6,7 @@ The site is a single bilingual page (French / English). Her business and BI back
 
 ## Site
 
-- [Portfolio (profile, experience & education, certifications, languages, skills, project, contact)](https://www.juliette-guyot.com/)
+- [Portfolio (profile, data projects, experience & education, certifications, languages, skills, contact)](https://www.juliette-guyot.com/)
 
 ## Résumés
 
@@ -19,8 +19,8 @@ The site is a single bilingual page (French / English). Her business and BI back
 
 ## Education
 
-- Master in Data Science & Artificial Intelligence Strategy, emlyon business school (Paris), expected Dec. 2027. Key focus areas: machine learning, LLMs, recommender systems, Internet of Things, cloud computing, AI & ethics.
-- Academic exchange at McGill University (Montreal, Canada), Mar.-May 2027, as part of the emlyon Master.
+- Master in Data Science & Artificial Intelligence Strategy, emlyon business school (Paris), expected Dec. 2027. Key focus areas: machine learning, large language models, cloud computing, AI & ethics.
+- Academic exchange at McGill University (Montreal, Canada), Mar.-May 2027, as part of the emlyon Master. Planned coursework: recommender systems, Internet of Things.
 - BBA in International Business Management, EDHEC Business School (Lille), June 2026, Luxury Marketing concentration.
 - Academic exchange at Pace University, Lubin School of Business (New York, USA), Jan.-Jun. 2024, Global Manager Certificate (GMC): digital marketing, visual analytics, international trade & business.
 
@@ -31,11 +31,10 @@ The site is a single bilingual page (French / English). Her business and BI back
 - Absoluty Luxury Rental (Antibes) — Digital Marketing Assistant, Jun.-Aug. 2024: web pages ranked #1 on Google for 30 targeted keywords; video and social content; CRM email campaigns and Google Ads.
 - Hermès (Cannes) — Sales Assistant, Jun.-Aug. 2023.
 
-## Data projects
+## Data projects (shown on the portfolio and on the CV)
 
-- [Walmart Retail Analysis — Streamlit dashboard on weekly sales of 45 stores (2010-2012)](https://walmart-retail-analysis-rybp8bgwppzybghnnvt9p5.streamlit.app/) (shown on the portfolio).
-- Retail Sales Analysis (Maven Toys), SQL — listed on the CV: 829K sales across 50 stores; Electronics leads on margin rate (44.6% vs 21.2% for Toys).
-- Perceived Employability of Senior Executives, Python (pandas, scikit-learn) — listed on the CV: survey of 460 senior executives; linear regression (R² = 0.46) and logistic regression.
+- Retail Sales Analysis (Maven Toys), SQL: cleaned and joined 829K sales across 50 stores (views, CASE, window functions); Electronics leads on margin rate (44.6% vs 21.2% for Toys); December 2017 peaked at +41% vs the monthly average; 77 store-product lines out of stock.
+- Perceived Employability of Senior Executives, Python (pandas, scikit-learn): survey of 460 senior executives; linear regression (R² = 0.46) identified flexibility and value awareness as the main drivers of confidence; logistic regression to profile job seekers.
 
 ## Skills and languages
 
