@@ -556,3 +556,15 @@ footer{
 
 .entry h3 a{ text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .entry h3 a:hover{ opacity: 0.6; }
+
+.subhead{
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--slate);
+  margin: 2.2rem 0 0;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--ink);
+}
+.subhead:first-of-type{ margin-top: 1.6rem; }
