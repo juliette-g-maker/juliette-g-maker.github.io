@@ -20,7 +20,7 @@ The site is a single bilingual page (French / English). Her business and BI back
 ## Education
 
 - Master in Data Science & Artificial Intelligence Strategy, emlyon business school (Paris), expected Dec. 2027. Key focus areas: machine learning, large language models, cloud computing, AI & ethics.
-- Academic exchange at McGill University (Montreal, Canada), Mar.-May 2027, as part of the emlyon Master. Planned coursework: recommender systems, Internet of Things.
+- Academic exchange at McGill University (Montreal, Canada), Mar.-May 2027, as part of the emlyon Master. Key focus areas: recommender systems, Internet of Things.
 - BBA in International Business Management, EDHEC Business School (Lille), June 2026, Luxury Marketing concentration.
 - Academic exchange at Pace University, Lubin School of Business (New York, USA), Jan.-Jun. 2024, Global Manager Certificate (GMC): digital marketing, visual analytics, international trade & business.
 
