@@ -553,3 +553,6 @@ footer{
 
 .entry-org a{ text-decoration: underline; text-underline-offset: 3px; }
 .entry-org a:hover{ opacity: 0.6; }
+
+.entry h3 a{ text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.entry h3 a:hover{ opacity: 0.6; }
