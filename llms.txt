@@ -15,10 +15,10 @@ The site is a single bilingual page (French / English). Her business and BI back
 
 ## Background
 
-- Education: Master in Data Science & Artificial Intelligence Strategy, emlyon business school (Paris); BBA in International Business Management, EDHEC Business School (Luxury Marketing specialization, 2022-2026); academic exchange at Pace University, Lubin School of Business, New York (Global Manager Certificate, Jan.-Jun. 2024).
+- Education: Master in Data Science & Artificial Intelligence Strategy, emlyon business school (Paris, expected Dec. 2027, with an academic exchange at McGill University, Montreal, Mar.-May 2027); BBA in International Business Management, EDHEC Business School (Luxury Marketing specialization, 2022-2026); academic exchange at Pace University, Lubin School of Business, New York (Global Manager Certificate, Jan.-Jun. 2024).
 - Experience: Chanel — Customer Engagement Project Manager Assistant, Fragrance & Beauty Wholesale (Jan.-Jul. 2026); Chanel — Learning Manager Assistant, Grand Cambon flagships (Jan.-Jul. 2025); Absoluty Luxury Rental — Digital Marketing Assistant (summer 2024); Hermès — Sales Assistant (summer 2023).
 - Skills: Power BI, Tableau, Salesforce, Google Analytics, Google Ads, SEMrush, Excel, Python, SQL, Git & GitHub, statistics, machine learning.
-- Languages: French (native), English (C1).
+- Languages: French (native), English (C1, TOEIC 985/990).
 
 ## Project
 
