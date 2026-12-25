@@ -35,6 +35,7 @@ The site is a single bilingual page (French / English). Her business and BI back
 
 - Retail Sales Analysis (Maven Toys), SQL: cleaned and joined 829K sales across 50 stores (views, CASE, window functions); Electronics leads on margin rate (44.6% vs 21.2% for Toys); December 2017 peaked at +41% vs the monthly average; 77 store-product lines out of stock.
 - Perceived Employability of Senior Executives, Python (pandas, scikit-learn): survey of 460 senior executives; linear regression (R² = 0.46) identified flexibility and value awareness as the main drivers of confidence; logistic regression to profile job seekers.
+- [Walmart Retail Analysis — Streamlit dashboard on weekly sales of 45 stores (2010-2012)](https://walmart-retail-analysis-rybp8bgwppzybghnnvt9p5.streamlit.app/): from data cleaning to a deployed dashboard.
 
 ## Skills and languages
 
